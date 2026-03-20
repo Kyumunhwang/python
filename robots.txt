@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://python-for-9th-graders.vercel.app/sitemap.xml
